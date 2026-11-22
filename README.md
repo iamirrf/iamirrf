@@ -57,10 +57,15 @@
 
 | ⚙️ Project | 📈 Impact |
 |:-----------:|:----------|
+| **Codellion LLC** | Founder. The studio behind Cognein, HolyHer, HolyHim, HeadMax, and SunRize |
+| **Cognein** | AI learning app: five-minute daily practical-AI lessons, live on the App Store and Google Play |
+| **HolyHer** | Daily Bible devotional for women, live on the App Store |
+| **HolyHim** | Daily Bible app for men, live on the App Store |
+| **HeadMax** | Mental fitness app with ranked knowledge battles, in development |
+| **SunRize** | Morning rituals app, in development |
 | **Autograders @ Duke** | Automated grading & analytics for 200 + students using Python + Pytest |
 | **ForeDash @ NFCU** | ML forecasting pipeline (+25 % accuracy / 60 % faster processing) |
 | **Berea IT Systems** | Refactored .NET & SQL apps for 1.6 K users → higher uptime |
-| **Evolve AI** | Cross-platform AI learning app — live on App Store |
 
 </div>
 
