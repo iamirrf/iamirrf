@@ -39,9 +39,8 @@ Software engineer with experience across full-stack web development, mobile appl
 
 | Project | Summary |
 |:--------|:--------|
-| **Codellion LLC** | Founder. Software studio behind Cognein, HolyHer, HolyHim, HeadMax, and SunRize |
+| **Codellion LLC** | Founder. Software studio behind Cognein, HeadMax, and SunRize |
 | **Cognein** | AI learning app with five-minute daily practical-AI lessons. Live on the App Store and Google Play |
-| **HolyHer / HolyHim** | Daily devotional apps for women and men. Live on the App Store |
 | **ForeDash · Navy Federal** | Machine learning forecasting pipeline: +25% forecast accuracy, ~60% reduction in manual processing time |
 | **Autograders · Duke University** | Automated grading and analytics tooling for 200+ students, built with Python and Pytest |
 | **Berea College IT** | Refactored .NET and SQL applications serving 1,600+ users, improving system uptime |
@@ -50,9 +49,6 @@ Software engineer with experience across full-stack web development, mobile appl
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=iamirrf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamirrf&layout=compact&theme=tokyonight&hide_border=true" width="48%">
-  <br><br>
   <img src="https://streak-stats.demolab.com?user=iamirrf&theme=tokyonight&hide_border=true" width="80%">
 
 </div>
