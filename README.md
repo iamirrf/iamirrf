@@ -1,73 +1,50 @@
-<!-- ────────────────────────────────────────────── -->
-<!--   A M I R H O S S E I N   A R E F             -->
-<!--   Hyper-Minimal Tech Identity (Final Version)  -->
-<!-- ────────────────────────────────────────────── -->
-
 <div align="center">
 
-  <!-- Header -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=34&duration=2500&color=00FFF7&center=true&vCenter=true&width=900&lines=Amirhossein+Aref;Engineer+|+Strategist+|+Vision+Architect" alt="Typing SVG" />
+# Amirhossein Aref
 
-  <br>
+**Software Engineer** · Full-Stack Development · Applied AI Systems
 
-  <!-- Contact Buttons -->
-  <a href="mailto:amirhosseinaref@outlook.com">
-    <img src="https://img.shields.io/badge/Contact-0A0A0A?style=for-the-badge&logo=maildotru&logoColor=00FFF7" alt="Contact" />
-  </a>
-  <a href="https://linkedin.com/in/iamirrf">
-    <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00FFF7" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/iamirrf">
-    <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=00FFF7" alt="GitHub" />
-  </a>
-
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:0A0A0A&height=1&section=header"/>
-</div>
-
----
-
-<div align="center">
-
-### 🧠 Focus  
-
-| 🛠️ Build | 🧩 Explore | ⚡ Create |
-|:----------:|:-----------:|:----------:|
-| **Evolve AI** — cross-platform learning ecosystem powered by intelligent design | **Machine Learning**, forecasting models, cognitive UX | Tools that **evolve with people**, not just for them |
+<a href="mailto:amirhosseinaref@outlook.com">
+  <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://linkedin.com/in/iamirrf">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/iamirrf">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
 ---
 
-<div align="center">
+### About
 
-### ⚙️ Core Stack  
-
-| Languages | Frameworks | Tools & Tech |
-|:----------:|:-----------:|:-------------:|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="42"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="42"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="42"/> <br> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="42"/> |
-
-</div>
+Software engineer with experience across full-stack web development, mobile applications, and applied machine learning. Founder of Codellion LLC, where I design, build, and ship production software, including published apps on the App Store and Google Play. Previous experience includes research software development at Duke University, a machine learning forecasting project at Navy Federal Credit Union, and enterprise IT systems work at Berea College.
 
 ---
 
-<div align="center">
+### Technical Skills
 
-### 🏗 Highlights  
+| Area | Technologies |
+|:-----|:-------------|
+| **Languages** | Python, Java, TypeScript, Dart, C#, SQL |
+| **Frameworks** | React, Spring Boot, Flutter, Node.js, FastAPI, .NET |
+| **Cloud & DevOps** | AWS, Google Cloud, Docker, GitHub Actions, CI/CD |
+| **Data** | PostgreSQL, MongoDB, Firebase, pgvector |
 
-| ⚙️ Project | 📈 Impact |
-|:-----------:|:----------|
-| **Codellion LLC** | Founder. The studio behind Cognein, HolyHer, HolyHim, HeadMax, and SunRize |
-| **Cognein** | AI learning app: five-minute daily practical-AI lessons, live on the App Store and Google Play |
-| **HolyHer** | Daily Bible devotional for women, live on the App Store |
-| **HolyHim** | Daily Bible app for men, live on the App Store |
-| **HeadMax** | Mental fitness app with ranked knowledge battles, in development |
-| **SunRize** | Morning rituals app, in development |
-| **Autograders @ Duke** | Automated grading & analytics for 200 + students using Python + Pytest |
-| **ForeDash @ NFCU** | ML forecasting pipeline (+25 % accuracy / 60 % faster processing) |
-| **Berea IT Systems** | Refactored .NET & SQL apps for 1.6 K users → higher uptime |
+---
 
-</div>
+### Selected Work
+
+| Project | Summary |
+|:--------|:--------|
+| **Codellion LLC** | Founder. Software studio behind Cognein, HolyHer, HolyHim, HeadMax, and SunRize |
+| **Cognein** | AI learning app with five-minute daily practical-AI lessons. Live on the App Store and Google Play |
+| **HolyHer / HolyHim** | Daily devotional apps for women and men. Live on the App Store |
+| **ForeDash · Navy Federal** | Machine learning forecasting pipeline: +25% forecast accuracy, ~60% reduction in manual processing time |
+| **Autograders · Duke University** | Automated grading and analytics tooling for 200+ students, built with Python and Pytest |
+| **Berea College IT** | Refactored .NET and SQL applications serving 1,600+ users, improving system uptime |
 
 ---
 
@@ -77,16 +54,5 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamirrf&layout=compact&theme=tokyonight&hide_border=true" width="48%">
   <br><br>
   <img src="https://streak-stats.demolab.com?user=iamirrf&theme=tokyonight&hide_border=true" width="80%">
-
-</div>
-
----
-
-<div align="center">
-
-### ✦ Principle  
-> Precision  |  Depth  |  Momentum  
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,100:0A0A0A&section=footer"/>
 
 </div>
