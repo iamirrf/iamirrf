@@ -49,6 +49,6 @@ Software engineer with experience across full-stack web development, mobile appl
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=iamirrf&theme=tokyonight&hide_border=true" width="80%">
+  <img src="https://streak-stats.demolab.com?user=iamirrf&theme=dark&hide_border=true" width="80%">
 
 </div>
