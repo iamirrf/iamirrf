@@ -2,7 +2,7 @@
 
 # Amirhossein Aref
 
-**Software Engineer** · Full-Stack Development · Applied AI Systems
+**Software Engineering** ·  Data Science · Full-Stack Development · Applied AI Systems
 
 <a href="mailto:rf.amir@outlook.com">
   <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
