@@ -36,7 +36,7 @@ Software engineer with experience across full-stack web development, mobile appl
 
 | Project | Summary |
 |:--------|:--------|
-| **Codellion LLC** | Founder. Software studio behind Cognein, HeadMax, and SunRize |
+| **Codellion LLC** | Software studio behind Cognein, HeadMax, and SunRize |
 | **Cognein** | AI learning app with five-minute daily practical-AI lessons. Live on the App Store and Google Play |
 | **ForeDash · Navy Federal** | Machine learning forecasting pipeline: +25% forecast accuracy, ~60% reduction in manual processing time |
 | **Autograders · Duke University** | Automated grading and analytics tooling for 200+ students, built with Python and Pytest |
